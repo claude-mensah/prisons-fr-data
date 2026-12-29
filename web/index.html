@@ -3,11 +3,102 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Observatoire Carcéral — Statistiques mensuelles des prisons en France</title>
+    <title>Observatoire Carcéral — Surpopulation &amp; statistiques des prisons en France (Open Data)</title>
     <meta
       name="description"
-      content="Tableau de bord interactif des données officielles mensuelles du ministère de la Justice (DGAP / GENESIS) sur la population carcérale, la capacité opérationnelle et la densité par DISP et établissement."
+      content="Tableau de bord interactif des statistiques mensuelles officielles des prisons françaises (DGAP / GENESIS via data.gouv.fr) : surpopulation carcérale, densité par établissement et par DISP, matelas au sol, évolution sur 25 mois et exports CSV/JSON."
     />
+    <meta
+      name="keywords"
+      content="prisons françaises, surpopulation carcérale, densité carcérale, statistiques pénitentiaires, data.gouv.fr, open data justice, matelas au sol, DISP, maison d'arrêt, centre pénitentiaire, observatoire carcéral"
+    />
+    <meta name="author" content="Claude Mensah" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1E3A5F" />
+    <link rel="canonical" href="https://claude-mensah.github.io/prisons-fr-data/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph / LinkedIn / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Observatoire Carcéral — Open Data" />
+    <meta property="og:title" content="Observatoire Carcéral — Statistiques &amp; densité des prisons françaises" />
+    <meta
+      property="og:description"
+      content="Suivez chaque mois la population écrouée et détenue, la densité carcérale par DISP et par établissement, et les matelas au sol à partir des données officielles data.gouv.fr."
+    />
+    <meta property="og:url" content="https://claude-mensah.github.io/prisons-fr-data/" />
+    <meta property="og:image" content="https://claude-mensah.github.io/prisons-fr-data/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Aperçu de l'Observatoire Carcéral — Open Data prisons françaises" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Observatoire Carcéral — Prisons françaises (Open Data)" />
+    <meta
+      name="twitter:description"
+      content="Densité carcérale, surpopulation par DISP et établissement, évolution sur 25 mois et jeux de données CSV/JSON propres mis à jour chaque mois."
+    />
+    <meta name="twitter:image" content="https://claude-mensah.github.io/prisons-fr-data/og-image.png" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Observatoire Carcéral",
+            "url": "https://claude-mensah.github.io/prisons-fr-data/",
+            "inLanguage": "fr-FR",
+            "applicationCategory": "GovernmentApplication",
+            "operatingSystem": "Web",
+            "description": "Tableau de bord interactif des statistiques mensuelles officielles des établissements pénitentiaires français (densité carcérale, capacité opérationnelle, matelas au sol, prévenus et condamnés).",
+            "isAccessibleForFree": true,
+            "license": "https://opensource.org/licenses/MIT",
+            "author": {
+              "@type": "Person",
+              "name": "Claude Mensah",
+              "url": "https://github.com/claude-mensah"
+            }
+          },
+          {
+            "@type": "Dataset",
+            "name": "Statistique mensuelle normalisée de la population écrouée et détenue en France",
+            "description": "Jeux de données CSV et JSON propres issus automatiquement des fichiers Excel mensuels publiés par le ministère de la Justice (DGAP / GENESIS) sur data.gouv.fr.",
+            "url": "https://github.com/claude-mensah/prisons-fr-data",
+            "sameAs": "https://www.data.gouv.fr/fr/datasets/statistique-mensuelle-de-la-population-ecrouee-et-detenue-en-france/",
+            "license": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+            "inLanguage": "fr",
+            "isAccessibleForFree": true,
+            "keywords": ["prisons", "surpopulation carcérale", "densité carcérale", "justice", "open data", "France"],
+            "creator": {
+              "@type": "Organization",
+              "name": "Ministère de la Justice — DGAP-SDEX"
+            },
+            "distribution": [
+              {
+                "@type": "DataDownload",
+                "encodingFormat": "text/csv",
+                "contentUrl": "https://claude-mensah.github.io/prisons-fr-data/data/establishments_latest.csv"
+              },
+              {
+                "@type": "DataDownload",
+                "encodingFormat": "text/csv",
+                "contentUrl": "https://claude-mensah.github.io/prisons-fr-data/data/monthly_timeseries.csv"
+              },
+              {
+                "@type": "DataDownload",
+                "encodingFormat": "application/json",
+                "contentUrl": "https://claude-mensah.github.io/prisons-fr-data/data/latest_summary.json"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,6 +108,22 @@
   </head>
   <body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#1E3A5F]/15 selection:text-[#1E3A5F]">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:720px;margin:2rem auto;padding:1rem;font-family:sans-serif;line-height:1.6;">
+        <h1>Observatoire Carcéral — Statistiques des prisons en France</h1>
+        <p>
+          Ce tableau de bord interactif nécessite JavaScript pour afficher les graphiques et le tableau filtrable.
+          Vous pouvez télécharger directement les données propres générées chaque mois depuis
+          <a href="https://www.data.gouv.fr/fr/datasets/statistique-mensuelle-de-la-population-ecrouee-et-detenue-en-france/">data.gouv.fr</a> :
+        </p>
+        <ul>
+          <li><a href="./data/establishments_latest.csv">Établissements et quartiers (CSV)</a></li>
+          <li><a href="./data/monthly_timeseries.csv">Série mensuelle nationale sur 25 mois (CSV)</a></li>
+          <li><a href="./data/latest_summary.json">Synthèse nationale (JSON)</a></li>
+          <li><a href="https://github.com/claude-mensah/prisons-fr-data">Code source sur GitHub</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
