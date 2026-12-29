@@ -1,0 +1,16 @@
+{
+  "dataset_id": "5369a048a3a729239d206322",
+  "dataset_url": "https://www.data.gouv.fr/fr/datasets/statistique-mensuelle-de-la-population-ecrouee-et-detenue-en-france/",
+  "resource_title": "Statistiques mensuelles de la population détenue et écrouée - Situation à septembre 2026",
+  "resource_url": "https://static.data.gouv.fr/resources/statistique-mensuelle-de-la-population-ecrouee-et-detenue-en-france/20261013-162028/statistique-etablissements-01092026.xlsx",
+  "situation_date": "2026-09-01",
+  "sha256": "c7f92c3688cc60a81751623da12c04f48f66b29bcc692595c2d069ccfead1ae7",
+  "extracted_at": "2026-12-29T17:18:22.232027+00:00",
+  "counts": {
+    "monthly_timeseries": 25,
+    "disp_density": 12,
+    "type_density": 9,
+    "establishments_latest": 279,
+    "overcrowded_120": 136
+  }
+}

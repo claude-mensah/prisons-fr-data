@@ -1,0 +1,1362 @@
+[
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA ROCHEFORT",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 52,
+    "capacite_operationnelle": 52,
+    "detenus": 120,
+    "densite_pct": 230.8,
+    "ecart_places": 68
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA BAYONNE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 75,
+    "capacite_operationnelle": 75,
+    "detenus": 167,
+    "densite_pct": 222.7,
+    "ecart_places": 92
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA LIMOGES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 83,
+    "capacite_operationnelle": 83,
+    "detenus": 180,
+    "densite_pct": 216.9,
+    "ecart_places": 97
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "CP BORDEAUX GRADIGNAN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 586,
+    "capacite_operationnelle": 586,
+    "detenus": 1187,
+    "densite_pct": 202.6,
+    "ecart_places": 601
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "CP POITIERS VIVONNE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 305,
+    "capacite_operationnelle": 305,
+    "detenus": 597,
+    "densite_pct": 195.7,
+    "ecart_places": 292
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA TULLE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 47,
+    "capacite_operationnelle": 47,
+    "detenus": 91,
+    "densite_pct": 193.6,
+    "ecart_places": 44
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA NIORT",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 66,
+    "capacite_operationnelle": 66,
+    "detenus": 126,
+    "densite_pct": 190.9,
+    "ecart_places": 60
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA PERIGUEUX",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 99,
+    "capacite_operationnelle": 99,
+    "detenus": 187,
+    "densite_pct": 188.9,
+    "ecart_places": 88
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA SAINTES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 79,
+    "capacite_operationnelle": 79,
+    "detenus": 147,
+    "densite_pct": 186.1,
+    "ecart_places": 68
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA AGEN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 143,
+    "capacite_operationnelle": 143,
+    "detenus": 258,
+    "densite_pct": 180.4,
+    "ecart_places": 115
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA GUERET",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 32,
+    "capacite_operationnelle": 32,
+    "detenus": 51,
+    "densite_pct": 159.4,
+    "ecart_places": 19
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "CP MONT DE MARSAN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 367,
+    "capacite_operationnelle": 367,
+    "detenus": 578,
+    "densite_pct": 157.5,
+    "ecart_places": 211
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA ANGOULEME",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 236,
+    "capacite_operationnelle": 236,
+    "detenus": 321,
+    "densite_pct": 136.0,
+    "ecart_places": 85
+  },
+  {
+    "disp": "DISP BORDEAUX",
+    "etablissement": "MA PAU",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 242,
+    "capacite_operationnelle": 242,
+    "detenus": 299,
+    "densite_pct": 123.6,
+    "ecart_places": 57
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA TOURS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 144,
+    "capacite_operationnelle": 143,
+    "detenus": 320,
+    "densite_pct": 223.8,
+    "ecart_places": 177
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA AUXERRE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 101,
+    "capacite_operationnelle": 101,
+    "detenus": 225,
+    "densite_pct": 222.8,
+    "ecart_places": 124
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA LONS LE SAUNIER",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 39,
+    "capacite_operationnelle": 39,
+    "detenus": 81,
+    "densite_pct": 207.7,
+    "ecart_places": 42
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "CP VARENNES LE GRAND",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 209,
+    "capacite_operationnelle": 205,
+    "detenus": 407,
+    "densite_pct": 198.5,
+    "ecart_places": 202
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA DIJON",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 185,
+    "capacite_operationnelle": 185,
+    "detenus": 350,
+    "densite_pct": 189.2,
+    "ecart_places": 165
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA BOURGES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 115,
+    "capacite_operationnelle": 109,
+    "detenus": 202,
+    "densite_pct": 185.3,
+    "ecart_places": 93
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA BLOIS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 114,
+    "capacite_operationnelle": 114,
+    "detenus": 202,
+    "densite_pct": 177.2,
+    "ecart_places": 88
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "CP CHATEAUROUX",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 105,
+    "capacite_operationnelle": 105,
+    "detenus": 184,
+    "densite_pct": 175.2,
+    "ecart_places": 79
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA BESANCON",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 276,
+    "capacite_operationnelle": 276,
+    "detenus": 476,
+    "densite_pct": 172.5,
+    "ecart_places": 200
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA VESOUL",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 50,
+    "capacite_operationnelle": 50,
+    "detenus": 84,
+    "densite_pct": 168.0,
+    "ecart_places": 34
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA NEVERS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 117,
+    "capacite_operationnelle": 117,
+    "detenus": 196,
+    "densite_pct": 167.5,
+    "ecart_places": 79
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "CP ORLEANS SARAN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 538,
+    "capacite_operationnelle": 538,
+    "detenus": 865,
+    "densite_pct": 160.8,
+    "ecart_places": 327
+  },
+  {
+    "disp": "DISP DIJON",
+    "etablissement": "MA MONTBELIARD",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 41,
+    "capacite_operationnelle": 41,
+    "detenus": 59,
+    "densite_pct": 143.9,
+    "ecart_places": 18
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "MA AMIENS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 268,
+    "capacite_operationnelle": 268,
+    "detenus": 643,
+    "densite_pct": 239.9,
+    "ecart_places": 375
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "MA BETHUNE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 180,
+    "capacite_operationnelle": 177,
+    "detenus": 390,
+    "densite_pct": 220.3,
+    "ecart_places": 213
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "CP LAON",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 189,
+    "capacite_operationnelle": 189,
+    "detenus": 376,
+    "densite_pct": 198.9,
+    "ecart_places": 187
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "MA DOUAI",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 383,
+    "capacite_operationnelle": 267,
+    "detenus": 518,
+    "densite_pct": 194.0,
+    "ecart_places": 251
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "CP LONGUENESSE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 193,
+    "capacite_operationnelle": 193,
+    "detenus": 342,
+    "densite_pct": 177.2,
+    "ecart_places": 149
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "CP LILLE LOOS SEQUEDIN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 581,
+    "capacite_operationnelle": 581,
+    "detenus": 1025,
+    "densite_pct": 176.4,
+    "ecart_places": 444
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "CP LILLE ANNOEULLIN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 429,
+    "capacite_operationnelle": 429,
+    "detenus": 755,
+    "densite_pct": 176.0,
+    "ecart_places": 326
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "MA VALENCIENNES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 212,
+    "capacite_operationnelle": 212,
+    "detenus": 359,
+    "densite_pct": 169.3,
+    "ecart_places": 147
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "CP MAUBEUGE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 200,
+    "capacite_operationnelle": 200,
+    "detenus": 336,
+    "densite_pct": 168.0,
+    "ecart_places": 136
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "CP BEAUVAIS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 586,
+    "capacite_operationnelle": 586,
+    "detenus": 832,
+    "densite_pct": 142.0,
+    "ecart_places": 246
+  },
+  {
+    "disp": "DISP LILLE",
+    "etablissement": "MA ARRAS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 205,
+    "capacite_operationnelle": 193,
+    "detenus": 259,
+    "densite_pct": 134.2,
+    "ecart_places": 66
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "MA LE PUY EN VELAY",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 36,
+    "capacite_operationnelle": 36,
+    "detenus": 92,
+    "densite_pct": 255.6,
+    "ecart_places": 56
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP ST QUENTIN FALLAVIER",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 239,
+    "capacite_operationnelle": 239,
+    "detenus": 489,
+    "densite_pct": 204.6,
+    "ecart_places": 250
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "MA LYON CORBAS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 678,
+    "capacite_operationnelle": 678,
+    "detenus": 1350,
+    "densite_pct": 199.1,
+    "ecart_places": 672
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "MA CHAMBERY",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 93,
+    "capacite_operationnelle": 90,
+    "detenus": 170,
+    "densite_pct": 188.9,
+    "ecart_places": 80
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP GRENOBLE VARCES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 232,
+    "capacite_operationnelle": 224,
+    "detenus": 422,
+    "densite_pct": 188.4,
+    "ecart_places": 198
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP MOULINS YZEURE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 146,
+    "capacite_operationnelle": 146,
+    "detenus": 266,
+    "densite_pct": 182.2,
+    "ecart_places": 120
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "MA MONTLUCON",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 22,
+    "capacite_operationnelle": 22,
+    "detenus": 40,
+    "densite_pct": 181.8,
+    "ecart_places": 18
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP ST ETIENNE LA TALAUDIERE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 287,
+    "capacite_operationnelle": 287,
+    "detenus": 502,
+    "densite_pct": 174.9,
+    "ecart_places": 215
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP VALENCE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 344,
+    "capacite_operationnelle": 344,
+    "detenus": 584,
+    "densite_pct": 169.8,
+    "ecart_places": 240
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP RIOM",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 384,
+    "capacite_operationnelle": 384,
+    "detenus": 651,
+    "densite_pct": 169.5,
+    "ecart_places": 267
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "MA BONNEVILLE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 187,
+    "capacite_operationnelle": 187,
+    "detenus": 315,
+    "densite_pct": 168.4,
+    "ecart_places": 128
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP AITON",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 219,
+    "capacite_operationnelle": 219,
+    "detenus": 362,
+    "densite_pct": 165.3,
+    "ecart_places": 143
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP BOURG EN BRESSE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 351,
+    "capacite_operationnelle": 351,
+    "detenus": 528,
+    "densite_pct": 150.4,
+    "ecart_places": 177
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "CP VILLEFRANCHE SUR SAONE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 599,
+    "capacite_operationnelle": 599,
+    "detenus": 890,
+    "densite_pct": 148.6,
+    "ecart_places": 291
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "MA AURILLAC",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 72,
+    "capacite_operationnelle": 72,
+    "detenus": 99,
+    "densite_pct": 137.5,
+    "ecart_places": 27
+  },
+  {
+    "disp": "DISP LYON",
+    "etablissement": "MA PRIVAS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 57,
+    "capacite_operationnelle": 57,
+    "detenus": 76,
+    "densite_pct": 133.3,
+    "ecart_places": 19
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "CP AVIGNON LE PONTET",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 394,
+    "capacite_operationnelle": 394,
+    "detenus": 756,
+    "densite_pct": 191.9,
+    "ecart_places": 362
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "MA NICE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 355,
+    "capacite_operationnelle": 355,
+    "detenus": 594,
+    "densite_pct": 167.3,
+    "ecart_places": 239
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "CP TOULON LA FARLEDE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 394,
+    "capacite_operationnelle": 394,
+    "detenus": 627,
+    "densite_pct": 159.1,
+    "ecart_places": 233
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "CP AIX LUYNES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 1233,
+    "capacite_operationnelle": 1233,
+    "detenus": 1928,
+    "densite_pct": 156.4,
+    "ecart_places": 695
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "MA AJACCIO",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 53,
+    "capacite_operationnelle": 53,
+    "detenus": 82,
+    "densite_pct": 154.7,
+    "ecart_places": 29
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "MA DRAGUIGNAN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 504,
+    "capacite_operationnelle": 504,
+    "detenus": 769,
+    "densite_pct": 152.6,
+    "ecart_places": 265
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "CP MARSEILLE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 1253,
+    "capacite_operationnelle": 1253,
+    "detenus": 1856,
+    "densite_pct": 148.1,
+    "ecart_places": 603
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "MA GRASSE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 574,
+    "capacite_operationnelle": 574,
+    "detenus": 805,
+    "densite_pct": 140.2,
+    "ecart_places": 231
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "CP BORGO",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 193,
+    "capacite_operationnelle": 193,
+    "detenus": 265,
+    "densite_pct": 137.3,
+    "ecart_places": 72
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "MA DIGNE LES BAINS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 35,
+    "capacite_operationnelle": 35,
+    "detenus": 46,
+    "densite_pct": 131.4,
+    "ecart_places": 11
+  },
+  {
+    "disp": "DISP MARSEILLE",
+    "etablissement": "MA GAP",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 38,
+    "capacite_operationnelle": 38,
+    "detenus": 47,
+    "densite_pct": 123.7,
+    "ecart_places": 9
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP BOIS D ARCY",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 470,
+    "capacite_operationnelle": 470,
+    "detenus": 980,
+    "densite_pct": 208.5,
+    "ecart_places": 510
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP MEAUX CHAUCONIN NEUFMONTIERS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 384,
+    "capacite_operationnelle": 384,
+    "detenus": 795,
+    "densite_pct": 207.0,
+    "ecart_places": 411
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP PARIS LA SANTE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 657,
+    "capacite_operationnelle": 657,
+    "detenus": 1311,
+    "densite_pct": 199.5,
+    "ecart_places": 654
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP NANTERRE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 597,
+    "capacite_operationnelle": 597,
+    "detenus": 1180,
+    "densite_pct": 197.7,
+    "ecart_places": 583
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP SEINE SAINT DENIS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 583,
+    "capacite_operationnelle": 583,
+    "detenus": 1145,
+    "densite_pct": 196.4,
+    "ecart_places": 562
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP OSNY PONTOISE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 570,
+    "capacite_operationnelle": 570,
+    "detenus": 1106,
+    "densite_pct": 194.0,
+    "ecart_places": 536
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CSL GAGNY",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 49,
+    "capacite_operationnelle": 49,
+    "detenus": 92,
+    "densite_pct": 187.8,
+    "ecart_places": 43
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP FLEURY MEROGIS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 2824,
+    "capacite_operationnelle": 2824,
+    "detenus": 5064,
+    "densite_pct": 179.3,
+    "ecart_places": 2240
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP FRESNES - Villejuif",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 84,
+    "capacite_operationnelle": 84,
+    "detenus": 148,
+    "densite_pct": 176.2,
+    "ecart_places": 64
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP FRESNES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 1338,
+    "capacite_operationnelle": 1338,
+    "detenus": 2280,
+    "densite_pct": 170.4,
+    "ecart_places": 942
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP NANTERRE",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 92,
+    "capacite_operationnelle": 92,
+    "detenus": 123,
+    "densite_pct": 133.7,
+    "ecart_places": 31
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CP PARIS LA SANTE",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 100,
+    "capacite_operationnelle": 100,
+    "detenus": 133,
+    "densite_pct": 133.0,
+    "ecart_places": 33
+  },
+  {
+    "disp": "DISP PARIS",
+    "etablissement": "CSL CORBEIL ESSONNES",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 80,
+    "capacite_operationnelle": 80,
+    "detenus": 104,
+    "densite_pct": 130.0,
+    "ecart_places": 24
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA LA ROCHE SUR YON",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 39,
+    "capacite_operationnelle": 17,
+    "detenus": 46,
+    "densite_pct": 270.6,
+    "ecart_places": 29
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA FONTENAY LE COMTE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 39,
+    "capacite_operationnelle": 39,
+    "detenus": 95,
+    "densite_pct": 243.6,
+    "ecart_places": 56
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA ST BRIEUC",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 85,
+    "capacite_operationnelle": 85,
+    "detenus": 190,
+    "densite_pct": 223.5,
+    "ecart_places": 105
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA LAVAL",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 71,
+    "capacite_operationnelle": 56,
+    "detenus": 117,
+    "densite_pct": 208.9,
+    "ecart_places": 61
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA EVREUX",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 162,
+    "capacite_operationnelle": 162,
+    "detenus": 314,
+    "densite_pct": 193.8,
+    "ecart_places": 152
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "CP NANTES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 508,
+    "capacite_operationnelle": 508,
+    "detenus": 976,
+    "densite_pct": 192.1,
+    "ecart_places": 468
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA ANGERS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 266,
+    "capacite_operationnelle": 266,
+    "detenus": 511,
+    "densite_pct": 192.1,
+    "ecart_places": 245
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA ST MALO",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 82,
+    "capacite_operationnelle": 82,
+    "detenus": 155,
+    "densite_pct": 189.0,
+    "ecart_places": 73
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA VANNES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 51,
+    "capacite_operationnelle": 51,
+    "detenus": 96,
+    "densite_pct": 188.2,
+    "ecart_places": 45
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA BREST",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 254,
+    "capacite_operationnelle": 254,
+    "detenus": 476,
+    "densite_pct": 187.4,
+    "ecart_places": 222
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "CP LORIENT",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 187,
+    "capacite_operationnelle": 187,
+    "detenus": 345,
+    "densite_pct": 184.5,
+    "ecart_places": 158
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "CP RENNES VEZIN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 477,
+    "capacite_operationnelle": 477,
+    "detenus": 839,
+    "densite_pct": 175.9,
+    "ecart_places": 362
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "CP LE MANS LES CROISETTES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 399,
+    "capacite_operationnelle": 399,
+    "detenus": 679,
+    "densite_pct": 170.2,
+    "ecart_places": 280
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "CP RENNES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 35,
+    "capacite_operationnelle": 35,
+    "detenus": 56,
+    "densite_pct": 160.0,
+    "ecart_places": 21
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA COUTANCES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 48,
+    "capacite_operationnelle": 48,
+    "detenus": 75,
+    "densite_pct": 156.2,
+    "ecart_places": 27
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "CP CAEN IFS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 551,
+    "capacite_operationnelle": 551,
+    "detenus": 778,
+    "densite_pct": 141.2,
+    "ecart_places": 227
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "CP LE HAVRE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 297,
+    "capacite_operationnelle": 297,
+    "detenus": 397,
+    "densite_pct": 133.7,
+    "ecart_places": 100
+  },
+  {
+    "disp": "DISP RENNES",
+    "etablissement": "MA CHERBOURG",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 46,
+    "capacite_operationnelle": 46,
+    "detenus": 59,
+    "densite_pct": 128.3,
+    "ecart_places": 13
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "MA STRASBOURG",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 432,
+    "capacite_operationnelle": 432,
+    "detenus": 755,
+    "densite_pct": 174.8,
+    "ecart_places": 323
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "CP MULHOUSE LUTTERBACH",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 350,
+    "capacite_operationnelle": 350,
+    "detenus": 590,
+    "densite_pct": 168.6,
+    "ecart_places": 240
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "MA SARREGUEMINES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 71,
+    "capacite_operationnelle": 71,
+    "detenus": 111,
+    "densite_pct": 156.3,
+    "ecart_places": 40
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "CP METZ",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 403,
+    "capacite_operationnelle": 403,
+    "detenus": 616,
+    "densite_pct": 152.9,
+    "ecart_places": 213
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "MA NANCY MAXEVILLE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 663,
+    "capacite_operationnelle": 663,
+    "detenus": 895,
+    "densite_pct": 135.0,
+    "ecart_places": 232
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "MA CHAUMONT",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 78,
+    "capacite_operationnelle": 78,
+    "detenus": 105,
+    "densite_pct": 134.6,
+    "ecart_places": 27
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "CP TROYES LAVAU",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 12,
+    "capacite_operationnelle": 12,
+    "detenus": 16,
+    "densite_pct": 133.3,
+    "ecart_places": 4
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "CP METZ",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 47,
+    "capacite_operationnelle": 47,
+    "detenus": 62,
+    "densite_pct": 131.9,
+    "ecart_places": 15
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "MA BAR LE DUC",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 80,
+    "capacite_operationnelle": 80,
+    "detenus": 103,
+    "densite_pct": 128.8,
+    "ecart_places": 23
+  },
+  {
+    "disp": "DISP STRASBOURG",
+    "etablissement": "CP TROYES LAVAU",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 464,
+    "capacite_operationnelle": 320,
+    "detenus": 388,
+    "densite_pct": 121.2,
+    "ecart_places": 68
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA CARCASSONNE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 64,
+    "capacite_operationnelle": 64,
+    "detenus": 157,
+    "densite_pct": 245.3,
+    "ecart_places": 93
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA NIMES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 341,
+    "capacite_operationnelle": 341,
+    "detenus": 814,
+    "densite_pct": 238.7,
+    "ecart_places": 473
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA TARBES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 70,
+    "capacite_operationnelle": 70,
+    "detenus": 159,
+    "densite_pct": 227.1,
+    "ecart_places": 89
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA FOIX",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 67,
+    "capacite_operationnelle": 65,
+    "detenus": 144,
+    "densite_pct": 221.5,
+    "ecart_places": 79
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "CP TOULOUSE SEYSSES",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 580,
+    "capacite_operationnelle": 580,
+    "detenus": 1284,
+    "densite_pct": 221.4,
+    "ecart_places": 704
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "CP PERPIGNAN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 196,
+    "capacite_operationnelle": 196,
+    "detenus": 432,
+    "densite_pct": 220.4,
+    "ecart_places": 236
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA RODEZ",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 99,
+    "capacite_operationnelle": 99,
+    "detenus": 217,
+    "densite_pct": 219.2,
+    "ecart_places": 118
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "CP BEZIERS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 389,
+    "capacite_operationnelle": 389,
+    "detenus": 808,
+    "densite_pct": 207.7,
+    "ecart_places": 419
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA ALBI",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 105,
+    "capacite_operationnelle": 105,
+    "detenus": 205,
+    "densite_pct": 195.2,
+    "ecart_places": 100
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA MONTAUBAN",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 142,
+    "capacite_operationnelle": 142,
+    "detenus": 270,
+    "densite_pct": 190.1,
+    "ecart_places": 128
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "CP VILLENEUVE LES MAGUELONE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 607,
+    "capacite_operationnelle": 607,
+    "detenus": 1103,
+    "densite_pct": 181.7,
+    "ecart_places": 496
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "MA MENDE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 49,
+    "capacite_operationnelle": 49,
+    "detenus": 74,
+    "densite_pct": 151.0,
+    "ecart_places": 25
+  },
+  {
+    "disp": "DISP TOULOUSE",
+    "etablissement": "CP BEZIERS",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 20,
+    "capacite_operationnelle": 20,
+    "detenus": 24,
+    "densite_pct": 120.0,
+    "ecart_places": 4
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP MAJICAVO",
+    "quartier": "CD/QCD",
+    "capacite_circulaire": 114,
+    "capacite_operationnelle": 114,
+    "detenus": 312,
+    "densite_pct": 273.7,
+    "ecart_places": 198
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP FAAA NUUTANIA",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 134,
+    "capacite_operationnelle": 134,
+    "detenus": 323,
+    "densite_pct": 241.0,
+    "ecart_places": 189
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP BAIE MAHAULT",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 219,
+    "capacite_operationnelle": 219,
+    "detenus": 468,
+    "densite_pct": 213.7,
+    "ecart_places": 249
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP REMIRE MONTJOLY",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 273,
+    "capacite_operationnelle": 273,
+    "detenus": 555,
+    "densite_pct": 203.3,
+    "ecart_places": 282
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP MAJICAVO",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 164,
+    "capacite_operationnelle": 164,
+    "detenus": 328,
+    "densite_pct": 200.0,
+    "ecart_places": 164
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP MATA UTU",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 5,
+    "capacite_operationnelle": 5,
+    "detenus": 10,
+    "densite_pct": 200.0,
+    "ecart_places": 5
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP DUCOS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 373,
+    "capacite_operationnelle": 371,
+    "detenus": 715,
+    "densite_pct": 192.7,
+    "ecart_places": 344
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "MA BASSE TERRE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 140,
+    "capacite_operationnelle": 140,
+    "detenus": 260,
+    "densite_pct": 185.7,
+    "ecart_places": 120
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP ST DENIS",
+    "quartier": "CD/QCD",
+    "capacite_circulaire": 17,
+    "capacite_operationnelle": 17,
+    "detenus": 31,
+    "densite_pct": 182.4,
+    "ecart_places": 14
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP ST DENIS",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 558,
+    "capacite_operationnelle": 558,
+    "detenus": 961,
+    "densite_pct": 172.2,
+    "ecart_places": 403
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP NOUMEA",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 196,
+    "capacite_operationnelle": 196,
+    "detenus": 324,
+    "densite_pct": 165.3,
+    "ecart_places": 128
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "MA ST PIERRE",
+    "quartier": "MA/QMA",
+    "capacite_circulaire": 114,
+    "capacite_operationnelle": 114,
+    "detenus": 183,
+    "densite_pct": 160.5,
+    "ecart_places": 69
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP FAAA NUUTANIA",
+    "quartier": "CSL/QSL",
+    "capacite_circulaire": 20,
+    "capacite_operationnelle": 20,
+    "detenus": 28,
+    "densite_pct": 140.0,
+    "ecart_places": 8
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP REMIRE MONTJOLY",
+    "quartier": "CD/QCD",
+    "capacite_circulaire": 343,
+    "capacite_operationnelle": 343,
+    "detenus": 469,
+    "densite_pct": 136.7,
+    "ecart_places": 126
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP NOUMEA",
+    "quartier": "CD/QCD",
+    "capacite_circulaire": 218,
+    "capacite_operationnelle": 194,
+    "detenus": 258,
+    "densite_pct": 133.0,
+    "ecart_places": 64
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP FAAA NUUTANIA",
+    "quartier": "CD/QCD",
+    "capacite_circulaire": 16,
+    "capacite_operationnelle": 16,
+    "detenus": 20,
+    "densite_pct": 125.0,
+    "ecart_places": 4
+  },
+  {
+    "disp": "DSPOM",
+    "etablissement": "CP BAIE MAHAULT",
+    "quartier": "CD/QCD",
+    "capacite_circulaire": 239,
+    "capacite_operationnelle": 239,
+    "detenus": 290,
+    "densite_pct": 121.3,
+    "ecart_places": 51
+  }
+]

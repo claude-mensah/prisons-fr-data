@@ -1,0 +1,49 @@
+name: Monthly Data Update
+
+on:
+  schedule:
+    # Exécute le pipeline le 15 de chaque mois à 06:00 UTC
+    - cron: "0 6 15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    name: Fetch, Parse & Validate data.gouv.fr
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run ETL pipeline from data.gouv.fr API
+        run: python -m scripts.fetch_and_parse
+
+      - name: Validate generated datasets
+        run: python -m scripts.validate_data
+
+      - name: Run unit tests
+        run: pytest -v
+
+      - name: Commit & push if data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed web/public/data
+          if git diff --cached --quiet; then
+            echo "Aucune nouvelle donnée à publier."
+          else
+            SITUATION=$(python -c "import json; print(json.load(open('data/processed/metadata.json'))['situation_date'])")
+            git commit -m "chore(data): mise à jour mensuelle — situation au ${SITUATION}"
+            git push
+          fi

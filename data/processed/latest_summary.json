@@ -1,0 +1,110 @@
+{
+  "situation_date": "2026-09-01",
+  "densite_totale_pct": 142.1,
+  "part_prevenus_pct": 27.3,
+  "ecart_places": 26672,
+  "kpis": {
+    "ecroues": {
+      "value": 107700,
+      "previous_year": 101412,
+      "yoy_pct": 6.2
+    },
+    "ecroues_non_detenus": {
+      "value": 17680,
+      "previous_year": 17101,
+      "yoy_pct": 3.4
+    },
+    "ddse": {
+      "value": 16729,
+      "previous_year": 16224,
+      "yoy_pct": 3.1
+    },
+    "placement_exterieur_non_heberge": {
+      "value": 951,
+      "previous_year": 877,
+      "yoy_pct": 8.4
+    },
+    "ecroues_detenus": {
+      "value": 90020,
+      "previous_year": 84311,
+      "yoy_pct": 6.8
+    },
+    "prevenus": {
+      "value": 24539,
+      "previous_year": 22364,
+      "yoy_pct": 9.7
+    },
+    "condamnes_prevenus": {
+      "value": 4175,
+      "previous_year": 3715,
+      "yoy_pct": 12.4
+    },
+    "condamnes_semi_liberte": {
+      "value": 2573,
+      "previous_year": 2531,
+      "yoy_pct": 1.7
+    },
+    "condamnes_placement_exterieur_heberge": {
+      "value": 211,
+      "previous_year": 221,
+      "yoy_pct": -4.5
+    },
+    "condamnes_hors_sl_pe": {
+      "value": 58522,
+      "previous_year": 55480,
+      "yoy_pct": 5.5
+    },
+    "places_operationnelles": {
+      "value": 63348,
+      "previous_year": 62614,
+      "yoy_pct": 1.2
+    },
+    "matelas_au_sol": {
+      "value": 8347,
+      "previous_year": 5500,
+      "yoy_pct": 51.8
+    }
+  },
+  "repartition_geo": [
+    {
+      "niveau": "Métropole",
+      "ecroues_detenus": 82944,
+      "ecroues_non_detenus": 16434,
+      "total_ecroues": 99378
+    },
+    {
+      "niveau": "Outre-Mer",
+      "ecroues_detenus": 7076,
+      "ecroues_non_detenus": 1246,
+      "total_ecroues": 8322
+    },
+    {
+      "niveau": "Total France entière",
+      "ecroues_detenus": 90020,
+      "ecroues_non_detenus": 17680,
+      "total_ecroues": 107700
+    }
+  ],
+  "density_buckets": [
+    {
+      "label": "32 établissements ou quartiers ont une densité supérieure ou égale à 200% ",
+      "count": 32
+    },
+    {
+      "label": "75 établissements ou quartiers ont une densité supérieure ou égale à 150% et inférieure à 200% ",
+      "count": 75
+    },
+    {
+      "label": "31 établissements ou quartiers ont une densité supérieure ou égale à 120% et inférieure à 150% ",
+      "count": 31
+    },
+    {
+      "label": "22 établissements ou quartiers ont une densité supérieure ou égale à 100% et inférieure à 120% ",
+      "count": 22
+    },
+    {
+      "label": "120 établissements ou quartiers ont une densité inférieure à 100%",
+      "count": 120
+    }
+  ]
+}
